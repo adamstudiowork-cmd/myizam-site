@@ -1,15 +1,21 @@
-// Товары-заглушки для блока «Новинки на складе» (фото и данные временные, из макета).
+// Товары блока «Новинки на складе»: настоящие позиции и фото с сайтов заводов-поставщиков.
+// fit: "contain" — предметное фото на белом фоне (показываем целиком), без него — интерьерное фото (обрезаем по рамке).
 const products = [
-  { img: "new-1", isNew: true,  meta: "В наличии · Метакам", name: "Акриловая ванна «Стрикт» 170×75, белая" },
-  { img: "new-2", isNew: true,  meta: "В наличии · Метакам", name: "Душевой угол «Универсал ПРО», чёрный профиль" },
-  { img: "new-3", isNew: false, meta: "В наличии · Метакам", name: "Душевой поддон «Тач» 90×90, чёрный" },
-  { img: "new-4", isNew: true,  meta: "В наличии · Santeri", name: "Раковина «Визит-40» с переливом, санфаянс" },
-  { img: "new-5", isNew: false, meta: "Под заказ · Santeri", name: "Унитаз-компакт «Воротынский», комфорт" },
-  { img: "new-6", isNew: true,  meta: "В наличии · Домино",  name: "Тумба подвесная «Амур 60» Классик" },
+  { img: "metakam-solo",          isNew: true,  meta: "Метакам · душевые поддоны", name: "Акриловый душевой поддон «Соло» с несъёмным экраном" },
+  { img: "santeri-vorotynskiy",   fit: "contain", meta: "Santeri · унитазы",       name: "Унитаз-компакт Santeri «Воротынский» (комфорт), белый" },
+  { img: "universal-nostalzhi",   fit: "contain", meta: "Универсал · чугунные ванны", name: "Чугунная ванна «Ностальжи» 170×75" },
+  { img: "domino-amur-60",        fit: "contain", meta: "Домино · мебель",          name: "Тумба подвесная под умывальник «Амур 60» Классик" },
+  { img: "metakam-touch",         isNew: true,  meta: "Метакам · душевые поддоны", name: "Акриловые душевые поддоны серии «Тач»" },
+  { img: "santeri-vizit-40",      fit: "contain", meta: "Santeri · раковины",       name: "Раковина Santeri «Визит-40» с переливом" },
+  { img: "metakam-strict",        fit: "contain", meta: "Метакам · акриловые ванны", name: "Акриловая ванна «Стрикт», белая" },
+  { img: "aniplast-ec255v",       fit: "contain", meta: "АНИ пласт · сифоны",       name: "Сифон для ванны АНИ пласт EC255V, клик-клак, с переливом" },
+  { img: "universal-sibiryachka", fit: "contain", meta: "Универсал · чугунные ванны", name: "Чугунная ванна «Сибирячка» 170×75" },
+  { img: "domino-unit-80",        fit: "contain", meta: "Домино · мебель",          name: "Тумба подвесная «Юнит 80» Графо" },
+  { img: "santeri-praym",         fit: "contain", meta: "Santeri · унитазы",       name: "Унитаз-компакт Santeri «Прайм» (комфорт), белый" },
+  { img: "metakam-grace",         fit: "contain", meta: "Метакам · акриловые ванны", name: "Акриловая ванна «Грейс»" },
 ];
 
-// Пока товаров мало, повторяем их, чтобы карусель листалась (15 карточек = 10 позиций, как в макете).
-const items = Array.from({ length: 15 }, (_, i) => products[i % products.length]);
+const items = products;
 
 function escapeHtml(s) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -19,7 +25,7 @@ function cardHtml(p) {
   return `
     <article class="card">
       <div class="card__photo">
-        <a href="#" class="card__photo-link"><img src="assets/img/${p.img}.webp" width="560" height="700" alt="${escapeHtml(p.name)}" loading="lazy"></a>
+        <a href="#" class="card__photo-link${p.fit === "contain" ? " card__photo-link--contain" : ""}"><img src="assets/img/p/${p.img}.webp" alt="${escapeHtml(p.name)}" loading="lazy"></a>
         ${p.isNew ? '<span class="card__badge">NEW</span>' : ""}
         <button class="card__add" type="button" aria-label="Добавить в список запроса" aria-pressed="false">
           <img src="assets/icons/plus.svg" width="20" height="20" alt="">

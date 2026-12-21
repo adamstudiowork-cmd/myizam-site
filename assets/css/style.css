@@ -195,7 +195,7 @@ ul { list-style: none; padding: 0; }
 .hotspot:focus-within .spot-card,
 .hotspot.is-open .spot-card { opacity: 1; visibility: visible; transform: translate(0, -50%); }
 .spot-card__img { flex: none; width: 64px; height: 64px; background: #f4f4f2; overflow: hidden; }
-.spot-card__img img { width: 100%; height: 100%; object-fit: cover; }
+.spot-card__img img { width: 100%; height: 100%; object-fit: contain; background: #fff; padding: 4px; }
 .spot-card__body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .spot-card__meta { font-size: 11px; color: var(--muted); }
 .spot-card__name { font-size: 13px; line-height: 17px; }
@@ -221,6 +221,8 @@ ul { list-style: none; padding: 0; }
 .hero__product-img--2 { left: -13.79%; top: -0.11%; width: 127.59%; height: 122.48%; }
 .hero__product img { transition: transform .4s; }
 .hero__product--photo .hero__product-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero__product--cut { background: #fff; }
+.hero__product--cut .hero__product-photo { inset: 22px 18px 40px; width: calc(100% - 36px); height: calc(100% - 62px); object-fit: contain; }
 .hero__product-cap {
   position: absolute;
   left: 12px;
@@ -285,23 +287,29 @@ ul { list-style: none; padding: 0; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 .brand-logo {
+  flex: none;
   display: flex;
   align-items: center;
-  gap: 8px;
   color: var(--logo-grey);
   white-space: nowrap;
   line-height: normal;
 }
-.brand-logo--viz       { border: 2px solid var(--logo-grey); padding: 4px 10px; font-weight: 800; font-size: 20px; letter-spacing: .08em; }
-.brand-logo--metakam   { font-weight: 800; font-size: 22px; }
-.brand-logo--reimar    { font-family: "Oswald", sans-serif; font-weight: 600; font-size: 24px; letter-spacing: .12em; }
-.brand-logo--donna     { font-family: "Playfair Display", serif; font-weight: 700; font-size: 24px; }
-.brand-logo--tevro     { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 22px; letter-spacing: .04em; }
-.brand-logo--antika    { font-family: "Playfair Display", serif; font-weight: 700; font-size: 22px; letter-spacing: .18em; }
-.brand-logo--universal { border: 2px solid var(--logo-grey); padding: 4px 10px; font-weight: 700; font-size: 18px; letter-spacing: .1em; }
-.brand-logo--santeri   { font-weight: 600; font-size: 26px; letter-spacing: -.02em; }
-.brand-logo--domino    { font-family: "Oswald", sans-serif; font-weight: 600; font-size: 24px; letter-spacing: .06em; }
-.brand-logo--ani       { font-weight: 800; font-size: 20px; letter-spacing: .02em; }
+/* Настоящие логотипы поставщиков: в покое серые, при наведении — в цвете */
+.brand-logo img {
+  width: auto;
+  max-width: none;
+  height: 34px;
+  filter: grayscale(1) opacity(.55);
+  transition: filter .3s;
+}
+.brand-logo:hover img { filter: none; }
+.brand-logo--viz img       { height: 38px; }
+.brand-logo--metakam img   { height: 34px; }
+.brand-logo--vizbrand img  { height: 64px; margin: 0 -18px; } /* в SVG ВИЗ есть поля вокруг знака */
+.brand-logo--universal img { height: 26px; }
+.brand-logo--santeri img   { height: 44px; }
+.brand-logo--domino img    { height: 26px; }
+.brand-logo--ani img       { height: 36px; }
 .brand-logo--baolong   { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 20px; letter-spacing: .06em; }
 
 /* ===== 03 Новинки ===== */
@@ -339,6 +347,9 @@ ul { list-style: none; padding: 0; }
 .card__photo-link { display: block; height: 100%; }
 .card__photo-link img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
 .card:hover .card__photo-link img { transform: scale(1.04); }
+/* Предметное фото с сайта завода: белый фон, товар целиком */
+.card__photo-link--contain { background: #fff; padding: 28px 22px; }
+.card__photo-link--contain img { object-fit: contain; }
 .card__add {
   position: absolute;
   top: 12px;
