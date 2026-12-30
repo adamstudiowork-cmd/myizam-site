@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О компании, заказ и доставка — Мыйзам</title>
+  <meta name="description" content="Как заказать, оплата и доставка, гарантия, бренды, Клуб Мыйзам и контакты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=5">
+  <link rel="stylesheet" href="../assets/css/catalog.css?v=5">
+</head>
+<body data-root="../">
+
+  <!-- Шапка -->
+  <header class="header">
+    <nav class="header__nav header__nav--left" aria-label="Каталог">
+      <a href="../catalog/?c=vanny" data-nav="vanny">Ванны</a>
+      <a href="../catalog/?c=dushevye" data-nav="dushevye">Душевые</a>
+      <a href="../catalog/?c=smesiteli" data-nav="smesiteli">Смесители</a>
+      <a href="../catalog/?c=sanfayans" data-nav="sanfayans">Санфаянс</a>
+      <a href="../catalog/?c=mebel-i-zerkala" data-nav="mebel-i-zerkala">Мебель</a>
+      <a href="../catalog/?c=komplektuyuschie" data-nav="komplektuyuschie">Комплектующие</a>
+    </nav>
+
+    <a href="../" class="logo" aria-label="Мыйзам — на главную">МЫЙЗАМ</a>
+
+    <div class="header__right">
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../info/#brands">Бренды</a>
+        <a href="../info/#partners">Магазинам</a>
+        <a href="../info/#about">О нас</a>
+        <a href="../info/#contacts">Контакты</a>
+        <a href="../info/#club" class="header__club">Клуб Мыйзам</a>
+      </nav>
+      <div class="header__icons">
+        <button class="icon-btn" type="button" data-search-open aria-label="Поиск"><img src="../assets/icons/search.svg" width="22" height="22" alt=""></button>
+        <a href="../request/" class="icon-btn icon-btn--badge" data-request-link aria-label="Список запроса">
+          <img src="../assets/icons/request-list.svg" width="22" height="22" alt="">
+          <span class="badge-count" hidden>0</span>
+        </a>
+        <a href="../info/#club" class="icon-btn header__user" aria-label="Клуб Мыйзам"><img src="../assets/icons/user.svg" width="22" height="22" alt=""></a>
+      </div>
+    </div>
+
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+
+    <div class="menu" id="menu">
+      <a href="../catalog/" class="menu__all">Весь каталог</a>
+      <div class="menu__col"><p class="menu__title">Для ванной</p><a href="../catalog/?c=vanny">Ванны</a><a href="../catalog/?c=ekrany">Экраны и каркасы</a><a href="../catalog/?c=ograzhdeniya">Душевые ограждения</a><a href="../catalog/?c=poddony">Душевые поддоны</a><a href="../catalog/?c=trapy">Трапы</a><a href="../catalog/?c=smesiteli">Смесители</a><a href="../catalog/?c=rakoviny">Раковины</a><a href="../catalog/?c=mebel">Мебель для ванной</a><a href="../catalog/?c=zerkala">Зеркала</a><a href="../catalog/?c=sifony">Сифоны</a><a href="../catalog/?c=polotentsesushiteli">Полотенцесушители</a><a href="../catalog/?c=aksessuary">Аксессуары</a></div>
+      <div class="menu__col"><p class="menu__title">Для туалета</p><a href="../catalog/?c=unitazy">Унитазы</a><a href="../catalog/?c=installyatsii">Инсталляции</a><a href="../catalog/?c=klavishi">Клавиши смыва</a><a href="../catalog/?c=armatura">Арматура для бачка</a><a href="../catalog/?c=gofry">Гофры и подключение</a></div>
+      <div class="menu__col"><p class="menu__title">Для кухни и дома</p><a href="../catalog/?c=mojki">Кухонные мойки</a><a href="../catalog/?c=kuhnya">Мебель для кухни</a><a href="../catalog/?c=chugun">Конвекторы, люки и водоотвод</a></div>
+      <div class="menu__col"><p class="menu__title">Мыйзам</p><a href="../info/#brands">Бренды</a><a href="../info/#partners">Магазинам</a><a href="../info/#about">О нас</a><a href="../info/#contacts">Контакты</a><a href="../info/#club">Клуб Мыйзам</a><a href="../info/#order">Как заказать</a></div>
+    </div>
+
+    <form class="search" action="../catalog/" method="get" role="search" hidden>
+      <img src="../assets/icons/search.svg" width="22" height="22" alt="">
+      <input class="search__input" type="search" name="q" placeholder="Название, бренд или артикул" aria-label="Поиск по каталогу" autocomplete="off">
+      <button class="search__close" type="button" data-search-close aria-label="Закрыть поиск"><span></span><span></span></button>
+      <div class="search__drop" data-search-drop hidden></div>
+    </form>
+  </header>
+
+  <main>
+
+    <nav class="crumbs" aria-label="Хлебные крошки"><a href="../">Главная</a><i></i><span>Покупателям</span></nav>
+    <div class="info">
+      <nav class="info__nav" aria-label="Разделы страницы"><a href="#order">Как заказать</a><a href="#partners">Сотрудничество с магазинами</a><a href="#club">Клуб Мыйзам</a><a href="#delivery">Оплата и доставка</a><a href="#warranty">Гарантия</a><a href="#faq">Ответы на вопросы</a><a href="#about">О нас</a><a href="#brands">Бренды</a><a href="#contacts">Контакты</a></nav>
+      <div class="info__body">
+        <h1 class="sr-only">О компании, заказ и доставка</h1>
+        <section id="order"><h2 class="info__title">Как заказать</h2><ol class="ol"><li>Добавьте нужные товары в <a href="../request/">список запроса</a> кнопкой «+» и укажите количество.</li><li>Отправьте список в WhatsApp. Можно просто позвонить или написать, какие товары нужны.</li><li>Менеджер подберёт позиции и пришлёт прайс.</li><li>После согласования отгрузим заказ со склада в Бишкеке.</li></ol><a class="btn btn--outline" href="../catalog/">Перейти в каталог</a></section>
+        <section id="partners"><h2 class="info__title">Сотрудничество с магазинами</h2><p>Мы поставляем сантехнику магазинам Кыргызстана. Цена зависит от объёма и состава заказа, поэтому на сайте вместо цены стоит «Цена по запросу».</p><p>Соберите список и отправьте его менеджеру: посчитаем цены по всем позициям сразу и предложим аналоги, если нужного товара нет.</p><a class="btn btn--slate" href="https://wa.me/996557962295?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81." target="_blank" rel="noopener">Получить прайс</a></section>
+        <section id="club"><h2 class="info__title">Клуб Мыйзам</h2><p>Партнёрские цены для дизайнеров и приглашённых клиентов. Чтобы узнать условия, напишите менеджеру.</p><a class="btn btn--slate" href="https://wa.me/996557962295" target="_blank" rel="noopener">Узнать условия</a></section>
+        <section id="delivery"><h2 class="info__title">Оплата и доставка</h2><p>Заказы отгружаем со склада в Бишкеке. Сроки и условия доставки обсуждаем отдельно по каждому заказу: они зависят от объёма и адреса.</p><p>Способ оплаты менеджер согласует с вами, когда пришлёт расчёт.</p></section>
+        <section id="warranty"><h2 class="info__title">Гарантия</h2><p>На товары действует гарантия завода-изготовителя. Если завод указывает срок, он есть в карточке товара, в разделе «Характеристики».</p><p>Например, на стальные ванны Reimar и Tevro завод даёт 30 лет, на Donna Vanna 10 лет, на Antika 5 лет.</p></section>
+        <section id="faq"><h2 class="info__title">Ответы на вопросы</h2><details class="acc"><summary>Почему на сайте нет цен?</summary><div>Цена зависит от объёма и состава заказа. Добавьте товары в список запроса, и менеджер пришлёт цены по каждой позиции.</div></details><details class="acc"><summary>Все товары из каталога есть на складе?</summary><div>В каталоге собран ассортимент заводов-поставщиков. Наличие и срок по нужным позициям уточнит менеджер.</div></details><details class="acc"><summary>Можно ли подобрать аналог?</summary><div>Да. Напишите, что ищете, и мы предложим похожий товар другого завода или размера.</div></details><details class="acc"><summary>Как отправить большой список?</summary><div>Соберите его на сайте и нажмите «Отправить в WhatsApp». Готовый список можно также скопировать или прислать своим файлом.</div></details></section>
+        <section id="about"><h2 class="info__title">О нас</h2><p>«Мыйзам Консалт» более 20 лет поставляет сантехнику магазинам Кыргызстана: ванны, душевые, санфаянс, мебель для ванной и комплектующие.</p><p>В каталоге собрана продукция заводов: Верх-Исетский завод, Метакам, Универсал, Santeri, Домино, АНИ пласт.</p></section>
+        <section id="brands"><h2 class="info__title">Бренды</h2><div class="brand-grid"><a class="brand-card" href="../catalog/?b=Метакам"><span><img src="../assets/logos/metakam.png" alt="Метакам" loading="lazy"></span><p>Акриловые ванны, душевые ограждения и поддоны, экраны</p></a><a class="brand-card" href="../catalog/?b=Reimar"><span><img src="../assets/logos/reimar.svg" alt="Reimar" loading="lazy"></span><p>Стальные ванны Верх-Исетского завода</p></a><a class="brand-card" href="../catalog/?b=Tevro"><span><img src="../assets/logos/tevro.svg" alt="Tevro" loading="lazy"></span><p>Стальные ванны Верх-Исетского завода</p></a><a class="brand-card" href="../catalog/?b=Donna Vanna"><span><img src="../assets/logos/donna-vanna.svg" alt="Donna Vanna" loading="lazy"></span><p>Стальные ванны Верх-Исетского завода</p></a><a class="brand-card" href="../catalog/?b=Antika"><span><img src="../assets/logos/antika.svg" alt="Antika" loading="lazy"></span><p>Стальные ванны, поддоны и мойки Верх-Исетского завода</p></a><a class="brand-card" href="../catalog/?b=Универсал"><span><img src="../assets/logos/universal.svg" alt="Универсал" loading="lazy"></span><p>Чугунные ванны, санфаянс, конвекторы и люки</p></a><a class="brand-card" href="../catalog/?b=Santeri"><span><img src="../assets/logos/santeri.png" alt="Santeri" loading="lazy"></span><p>Унитазы и раковины</p></a><a class="brand-card" href="../catalog/?b=Домино|Айсберг"><span><img src="../assets/logos/domino.png" alt="Домино" loading="lazy"></span><p>Мебель для ванной и зеркала, в том числе «Айсберг»</p></a><a class="brand-card" href="../catalog/?b=АНИ пласт"><span><img src="../assets/logos/ani.png" alt="АНИ пласт" loading="lazy"></span><p>Сифоны, трапы, инсталляции и арматура</p></a></div></section>
+        <section id="contacts"><h2 class="info__title">Контакты</h2><dl class="contacts"><dt>Телефон и WhatsApp</dt><dd><a href="tel:+996557962295">+996 557 962 295</a></dd><dt>Адрес</dt><dd>г. Бишкек, ул. Ибраимова, 253А</dd><dt>Компания</dt><dd>ОсОО «Мыйзам Консалт»</dd></dl><a class="btn btn--slate" href="https://wa.me/996557962295" target="_blank" rel="noopener">Написать в WhatsApp</a></section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="../" class="footer__logo" aria-label="Мыйзам — на главную">МЫЙЗАМ</a>
+        <p>ОсОО «Мыйзам Консалт»<br>Поставщик сантехники с 20-летним опытом<br>г. Бишкек, ул. Ибраимова, 253А</p>
+      </div>
+      <nav class="footer__col" aria-label="Каталог"><p>Каталог</p><a href="../catalog/?c=vanny">Ванны</a><a href="../catalog/?c=dushevye">Душевые</a><a href="../catalog/?c=smesiteli">Смесители</a><a href="../catalog/?c=sanfayans">Санфаянс</a><a href="../catalog/?c=mebel-i-zerkala">Мебель для ванной</a><a href="../catalog/?c=komplektuyuschie">Комплектующие</a></nav>
+      <nav class="footer__col" aria-label="Покупателям"><p>Покупателям</p><a href="../info/#about">О нас</a><a href="../info/#order">Как заказать</a><a href="../info/#delivery">Оплата и доставка</a><a href="../info/#warranty">Гарантия</a><a href="../info/#faq">Ответы на вопросы</a><a href="../request/">Список запроса</a></nav>
+      <div class="footer__col"><p>Контакты</p><a href="tel:+996557962295">+996 557 962 295</a><a href="https://wa.me/996557962295" target="_blank" rel="noopener">Написать в WhatsApp</a><a href="../info/#contacts">Адрес</a><a href="../info/#partners">Магазинам</a><a href="../info/#club">Клуб Мыйзам</a></div>
+      <div class="footer__price"><p>Пришлём прайс<br>в WhatsApp</p><a href="https://wa.me/996557962295?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81." target="_blank" rel="noopener" class="btn btn--slate">Запросить прайс</a></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Мыйзам — все права защищены</span><span>Фото и характеристики товаров предоставлены заводами-поставщиками</span></div>
+  </footer>
+
+  <script src="../assets/js/core.js?v=5"></script>
+</body>
+</html>

@@ -4,47 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Мыйзам — сантехника, которую выбирают магазины страны</title>
-  <meta name="claude:search" content="Превью вёрстки главной страницы сайта поставщика сантехники Мыйзам: шапка, первый экран с фото ванной, лента логотипов поставщиков и карусель новинок. Светлый минималистичный интернет-магазин сантехники.">
   <meta name="description" content="Более 20 лет поставляем ванны, душевые, санфаянс и мебель магазинам Кыргызстана. Склад в Бишкеке, партнёрские цены для Клуба Мыйзам.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@900&family=Oswald:wght@600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <link rel="stylesheet" href="assets/css/catalog.css?v=5">
 </head>
-<body>
+<body data-root="">
 
-  <!-- 01 Шапка -->
+  <!-- Шапка -->
   <header class="header">
     <nav class="header__nav header__nav--left" aria-label="Каталог">
-      <a href="#">Ванны</a>
-      <a href="#">Душевые</a>
-      <a href="#">Смесители</a>
-      <a href="#">Санфаянс</a>
-      <a href="#">Мебель</a>
-      <a href="#">Комплектующие</a>
+      <a href="catalog/?c=vanny" data-nav="vanny">Ванны</a>
+      <a href="catalog/?c=dushevye" data-nav="dushevye">Душевые</a>
+      <a href="catalog/?c=smesiteli" data-nav="smesiteli">Смесители</a>
+      <a href="catalog/?c=sanfayans" data-nav="sanfayans">Санфаянс</a>
+      <a href="catalog/?c=mebel-i-zerkala" data-nav="mebel-i-zerkala">Мебель</a>
+      <a href="catalog/?c=komplektuyuschie" data-nav="komplektuyuschie">Комплектующие</a>
     </nav>
 
-    <a href="/" class="logo" aria-label="Мыйзам — на главную">МЫЙЗАМ</a>
+    <a href="./" class="logo" aria-label="Мыйзам — на главную">МЫЙЗАМ</a>
 
     <div class="header__right">
       <nav class="header__nav" aria-label="Разделы">
-        <a href="#">Бренды</a>
-        <a href="#">Магазинам</a>
-        <a href="#">О нас</a>
-        <a href="#">Контакты</a>
-        <a href="#" class="header__club">Клуб Мыйзам</a>
+        <a href="info/#brands">Бренды</a>
+        <a href="info/#partners">Магазинам</a>
+        <a href="info/#about">О нас</a>
+        <a href="info/#contacts">Контакты</a>
+        <a href="info/#club" class="header__club">Клуб Мыйзам</a>
       </nav>
       <div class="header__icons">
-        <button class="icon-btn" type="button" aria-label="Поиск"><img src="assets/icons/search.svg" width="22" height="22" alt=""></button>
-        <a href="#" class="icon-btn icon-btn--badge" aria-label="Список запроса, 3 товара">
+        <button class="icon-btn" type="button" data-search-open aria-label="Поиск"><img src="assets/icons/search.svg" width="22" height="22" alt=""></button>
+        <a href="request/" class="icon-btn icon-btn--badge" data-request-link aria-label="Список запроса">
           <img src="assets/icons/request-list.svg" width="22" height="22" alt="">
-          <span class="badge-count">3</span>
+          <span class="badge-count" hidden>0</span>
         </a>
-        <a href="#" class="icon-btn" aria-label="Личный кабинет"><img src="assets/icons/user.svg" width="22" height="22" alt=""></a>
+        <a href="info/#club" class="icon-btn header__user" aria-label="Клуб Мыйзам"><img src="assets/icons/user.svg" width="22" height="22" alt=""></a>
       </div>
     </div>
 
-    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+
+    <div class="menu" id="menu">
+      <a href="catalog/" class="menu__all">Весь каталог</a>
+      <div class="menu__col"><p class="menu__title">Для ванной</p><a href="catalog/?c=vanny">Ванны</a><a href="catalog/?c=ekrany">Экраны и каркасы</a><a href="catalog/?c=ograzhdeniya">Душевые ограждения</a><a href="catalog/?c=poddony">Душевые поддоны</a><a href="catalog/?c=trapy">Трапы</a><a href="catalog/?c=smesiteli">Смесители</a><a href="catalog/?c=rakoviny">Раковины</a><a href="catalog/?c=mebel">Мебель для ванной</a><a href="catalog/?c=zerkala">Зеркала</a><a href="catalog/?c=sifony">Сифоны</a><a href="catalog/?c=polotentsesushiteli">Полотенцесушители</a><a href="catalog/?c=aksessuary">Аксессуары</a></div>
+      <div class="menu__col"><p class="menu__title">Для туалета</p><a href="catalog/?c=unitazy">Унитазы</a><a href="catalog/?c=installyatsii">Инсталляции</a><a href="catalog/?c=klavishi">Клавиши смыва</a><a href="catalog/?c=armatura">Арматура для бачка</a><a href="catalog/?c=gofry">Гофры и подключение</a></div>
+      <div class="menu__col"><p class="menu__title">Для кухни и дома</p><a href="catalog/?c=mojki">Кухонные мойки</a><a href="catalog/?c=kuhnya">Мебель для кухни</a><a href="catalog/?c=chugun">Конвекторы, люки и водоотвод</a></div>
+      <div class="menu__col"><p class="menu__title">Мыйзам</p><a href="info/#brands">Бренды</a><a href="info/#partners">Магазинам</a><a href="info/#about">О нас</a><a href="info/#contacts">Контакты</a><a href="info/#club">Клуб Мыйзам</a><a href="info/#order">Как заказать</a></div>
+    </div>
+
+    <form class="search" action="catalog/" method="get" role="search" hidden>
+      <img src="assets/icons/search.svg" width="22" height="22" alt="">
+      <input class="search__input" type="search" name="q" placeholder="Название, бренд или артикул" aria-label="Поиск по каталогу" autocomplete="off">
+      <button class="search__close" type="button" data-search-close aria-label="Закрыть поиск"><span></span><span></span></button>
+      <div class="search__drop" data-search-drop hidden></div>
+    </form>
   </header>
 
   <main>
@@ -56,7 +71,7 @@
 
         <div class="hotspot" style="left:41.23%; top:25.57%">
           <button class="hotspot__dot" type="button" aria-label="Товар: Акриловая ванна «Грейс»" aria-expanded="false"><img src="assets/icons/plus-dot.svg" width="16" height="16" alt=""></button>
-          <a href="#" class="spot-card">
+          <a href="product/?id=2346" class="spot-card">
             <span class="spot-card__img"><img src="assets/img/p/metakam-grace.webp" width="64" height="64" alt="" loading="lazy"></span>
             <span class="spot-card__body">
               <span class="spot-card__meta">Метакам · акриловые ванны</span>
@@ -67,7 +82,7 @@
         </div>
         <div class="hotspot" style="left:56.14%; top:46.88%">
           <button class="hotspot__dot" type="button" aria-label="Товар: Сифон для ванны EC255V, клик-клак" aria-expanded="false"><img src="assets/icons/plus-dot.svg" width="16" height="16" alt=""></button>
-          <a href="#" class="spot-card">
+          <a href="product/?id=344" class="spot-card">
             <span class="spot-card__img"><img src="assets/img/p/aniplast-ec255v.webp" width="64" height="64" alt="" loading="lazy"></span>
             <span class="spot-card__body">
               <span class="spot-card__meta">АНИ пласт · сифоны</span>
@@ -81,8 +96,8 @@
           <h1 class="hero__title">Сантехника,<br>которую выбирают магазины страны</h1>
           <p class="hero__text">Более 20 лет поставляем ванны, душевые, санфаянс и мебель магазинам Кыргызстана.</p>
           <div class="hero__buttons">
-            <a href="#" class="btn btn--hero btn--white">В каталог</a>
-            <a href="#price" class="btn btn--hero btn--outline-white">Получить прайс</a>
+            <a href="catalog/" class="btn btn--hero btn--white">В каталог</a>
+            <a href="https://wa.me/996557962295?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81." target="_blank" rel="noopener" class="btn btn--hero btn--outline-white">Получить прайс</a>
           </div>
         </div>
       </div>
@@ -90,66 +105,158 @@
       <aside class="hero__side" aria-label="Товары и ассортимент">
         <div class="hero__side-track">
           <div class="hero__side-group">
-            <a href="#" class="hero__product hero__product--photo hero__product--cut">
+            <a href="product/?id=2337" class="hero__product hero__product--photo hero__product--cut">
               <img class="hero__product-photo" src="assets/img/p/metakam-strict.webp" alt="Акриловая ванна «Стрикт»" loading="lazy">
               <span class="hero__product-cap"><span>Метакам</span>Акриловая ванна «Стрикт»</span>
             </a>
             <div class="hero__counter">
               <p class="hero__counter-num">&gt; 2 000</p>
-              <p class="hero__counter-text">позиций на складе в Бишкеке —<br>от ванн до сифонов</p>
-              <a href="#" class="hero__counter-link">В каталог</a>
+              <p class="hero__counter-text">позиций в каталоге —<br>от ванн до сифонов</p>
+              <a href="catalog/" class="hero__counter-link">В каталог</a>
             </div>
-            <a href="#" class="hero__product hero__product--photo">
+            <a href="product/?id=2322" class="hero__product hero__product--photo">
               <img class="hero__product-photo" src="assets/img/p/metakam-solo.webp" alt="Душевой поддон «Соло»" loading="lazy">
               <span class="hero__product-cap"><span>Новинка · Метакам</span>Душевой поддон «Соло» с экраном</span>
             </a>
             <div class="hero__counter">
               <p class="hero__counter-num">20+ лет</p>
               <p class="hero__counter-text">поставляем сантехнику<br>магазинам Кыргызстана</p>
-              <a href="#" class="hero__counter-link">О компании</a>
+              <a href="info/#about" class="hero__counter-link">О компании</a>
             </div>
-            <a href="#" class="hero__product hero__product--photo hero__product--cut">
+            <a href="product/?id=2362" class="hero__product hero__product--photo hero__product--cut">
               <img class="hero__product-photo" src="assets/img/p/universal-nostalzhi.webp" alt="Чугунная ванна «Ностальжи»" loading="lazy">
               <span class="hero__product-cap"><span>Универсал</span>Чугунная ванна «Ностальжи» 170×75</span>
             </a>
             <div class="hero__counter">
               <p class="hero__counter-num">10</p>
               <p class="hero__counter-text">заводов и брендов<br>на одном складе</p>
-              <a href="#" class="hero__counter-link">Бренды</a>
+              <a href="info/#brands" class="hero__counter-link">Бренды</a>
             </div>
-            <a href="#" class="hero__product hero__product--photo hero__product--cut">
+            <a href="product/?id=2496" class="hero__product hero__product--photo hero__product--cut">
               <img class="hero__product-photo" src="assets/img/p/santeri-vizit-40.webp" alt="Раковина «Визит-40»" loading="lazy">
               <span class="hero__product-cap"><span>Santeri</span>Раковина «Визит-40» с переливом</span>
             </a>
             <div class="hero__counter hero__counter--dark">
               <p class="hero__counter-num">Клуб Мыйзам</p>
               <p class="hero__counter-text">партнёрские цены для дизайнеров<br>и приглашённых клиентов</p>
-              <a href="#" class="hero__counter-link">Узнать условия</a>
+              <a href="info/#club" class="hero__counter-link">Узнать условия</a>
             </div>
-            <a href="#" class="hero__product hero__product--photo hero__product--cut">
+            <a href="product/?id=1618" class="hero__product hero__product--photo hero__product--cut">
               <img class="hero__product-photo" src="assets/img/p/domino-amur-60.webp" alt="Тумба «Амур 60»" loading="lazy">
               <span class="hero__product-cap"><span>Домино</span>Тумба подвесная «Амур 60» Классик</span>
             </a>
             <div class="hero__counter">
               <p class="hero__counter-num">15 минут</p>
               <p class="hero__counter-text">и прайс с остатками<br>уже у вас в WhatsApp</p>
-              <a href="#" class="hero__counter-link">Получить прайс</a>
+              <a href="https://wa.me/996557962295?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81." class="hero__counter-link">Получить прайс</a>
             </div>
-            <a href="#" class="hero__product hero__product--photo hero__product--cut">
+            <a href="product/?id=2493" class="hero__product hero__product--photo hero__product--cut">
               <img class="hero__product-photo" src="assets/img/p/santeri-vorotynskiy.webp" alt="Унитаз-компакт «Воротынский»" loading="lazy">
               <span class="hero__product-cap"><span>Santeri</span>Унитаз-компакт «Воротынский»</span>
             </a>
             <div class="hero__counter">
               <p class="hero__counter-num">Бишкек</p>
               <p class="hero__counter-text">собственный склад, самовывоз<br>и доставка по стране</p>
-              <a href="#" class="hero__counter-link">Контакты</a>
+              <a href="info/#contacts" class="hero__counter-link">Контакты</a>
             </div>
           </div>
         </div>
       </aside>
     </section>
 
-    <!-- 02b Поставщики -->
+    <!-- 02a Категории -->
+    <section class="cat-strip" aria-label="Категории">
+      <h2 class="section-title">Найдётся всё необходимое</h2>
+      <div class="cat-strip__row">
+        <div class="cat-strip__rooms">
+          <a class="cat-room" href="catalog/?c=dlya-vannoy"><span class="cat-room__ic"><img src="assets/icons/room-bath.svg" width="40" height="40" alt=""></span>Для ванной</a>
+          <a class="cat-room" href="catalog/?c=dlya-tualeta"><span class="cat-room__ic"><img src="assets/icons/room-wc.svg" width="40" height="40" alt=""></span>Для туалета</a>
+          <a class="cat-room" href="catalog/?c=dlya-kuhni"><span class="cat-room__ic"><img src="assets/icons/room-kitchen.svg" width="40" height="40" alt=""></span>Для кухни</a>
+        </div>
+        <div class="cat-strip__items">
+          <a class="cat-item" href="catalog/?c=vanny"><span class="cat-item__ph"><img src="assets/img/cat/vanny.webp" width="98" height="98" alt=""><i><img src="assets/icons/tag-drop.svg" alt=""></i></span>Ванны</a>
+          <a class="cat-item" href="catalog/?c=ograzhdeniya"><span class="cat-item__ph"><img src="assets/img/cat/ograzhdeniya.webp" width="98" height="98" alt=""><i><img src="assets/icons/tag-shower.svg" alt=""></i></span>Душевые ограждения</a>
+          <a class="cat-item" href="catalog/?c=poddony"><span class="cat-item__ph"><img src="assets/img/cat/poddony.webp" width="98" height="98" alt=""><i><img src="assets/icons/tag-tray.svg" alt=""></i></span>Душевые поддоны</a>
+          <a class="cat-item" href="catalog/?c=unitazy"><span class="cat-item__ph"><img src="assets/img/cat/unitazy.webp" width="98" height="98" alt=""><i><img src="assets/icons/tag-toilet.svg" alt=""></i></span>Унитазы</a>
+          <a class="cat-item" href="catalog/?c=rakoviny"><span class="cat-item__ph"><img src="assets/img/cat/rakoviny.webp" width="98" height="98" alt=""><i><img src="assets/icons/tag-sink.svg" alt=""></i></span>Раковины</a>
+          <a class="cat-item" href="catalog/?c=mebel"><span class="cat-item__ph"><img src="assets/img/cat/mebel.webp" width="98" height="98" alt=""></span>Мебель для ванной</a>
+          <a class="cat-item" href="catalog/?c=zerkala"><span class="cat-item__ph"><img src="assets/img/cat/zerkala.webp" width="98" height="98" alt=""></span>Зеркала</a>
+          <a class="cat-item" href="catalog/?c=smesiteli"><span class="cat-item__ph"><img src="assets/img/cat/smesiteli.webp" width="98" height="98" alt=""></span>Смесители</a>
+          <a class="cat-item" href="catalog/?c=installyatsii"><span class="cat-item__ph"><img src="assets/img/cat/installyatsii.webp" width="98" height="98" alt=""></span>Инсталляции</a>
+          <a class="cat-item" href="catalog/?c=klavishi"><span class="cat-item__ph"><img src="assets/img/cat/klavishi.webp" width="98" height="98" alt=""></span>Клавиши смыва</a>
+          <a class="cat-item" href="catalog/?c=trapy"><span class="cat-item__ph"><img src="assets/img/cat/trapy.webp" width="98" height="98" alt=""></span>Трапы</a>
+          <a class="cat-item" href="catalog/?c=sifony"><span class="cat-item__ph"><img src="assets/img/cat/sifony.webp" width="98" height="98" alt=""></span>Сифоны</a>
+          <a class="cat-item" href="catalog/?c=mojki"><span class="cat-item__ph"><img src="assets/img/cat/mojki.webp" width="98" height="98" alt=""></span>Кухонные мойки</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Новинки -->
+    <section class="products" id="new">
+      <div class="products__head">
+        <h2 class="section-title">Новинки на складе</h2>
+        <a href="catalog/" class="btn btn--outline">Все товары</a>
+      </div>
+      <div class="carousel" data-carousel="new">
+        <div class="carousel__track" data-track></div>
+        <div class="carousel__dots" data-dots></div>
+      </div>
+    </section>
+
+    <!-- 06 Каталог -->
+    <section class="bento-wrap">
+      <h2 class="section-title">Каталог сантехники Мыйзам</h2>
+      <p class="bento-wrap__text">Всё для ванной комнаты на одном складе: от ванн и душевых до сифонов и арматуры.<br>Выбирайте категорию — покажем наличие и партнёрские цены.</p>
+      <div class="bento">
+        <a class="bento__item bento__item--1" href="catalog/?c=vanny&amp;t=Акриловые"><img src="assets/img/home/b1.webp" alt="" loading="lazy"><span>Акриловые ванны</span></a>
+        <a class="bento__item bento__item--2" href="catalog/?c=ograzhdeniya"><img src="assets/img/home/b2.webp" alt="" loading="lazy"><span>Душевые ограждения</span></a>
+        <a class="bento__item bento__item--3" href="catalog/?c=smesiteli"><img src="assets/img/home/b3.webp" alt="" loading="lazy"><span>Смесители</span></a>
+        <a class="bento__item bento__item--4" href="catalog/?c=sanfayans"><img src="assets/img/home/b4.webp" alt="" loading="lazy"><span>Унитазы и раковины</span></a>
+        <a class="bento__item bento__item--5" href="catalog/?c=vanny&amp;t=Стальные|Чугунные"><img src="assets/img/home/b5.webp" alt="" loading="lazy"><span>Стальные и чугунные ванны</span></a>
+        <a class="bento__item bento__item--6" href="catalog/?c=mebel"><img src="assets/img/home/b6.webp" alt="" loading="lazy"><span>Мебель для ванной</span></a>
+        <a class="bento__item bento__item--7" href="catalog/?c=komplektuyuschie"><img src="assets/img/home/b7.webp" alt="" loading="lazy"><span>Сифоны и комплектующие</span></a>
+      </div>
+    </section>
+
+    <!-- 08 Выбор магазинов -->
+    <section class="products" id="choice">
+      <div class="products__head">
+        <h2 class="section-title">Выбор магазинов</h2>
+        <a href="catalog/" class="btn btn--outline">Все товары</a>
+      </div>
+      <div class="carousel" data-carousel="choice">
+        <div class="carousel__track" data-track></div>
+        <div class="carousel__dots" data-dots></div>
+      </div>
+    </section>
+
+    <!-- 07c Полезные карточки -->
+    <section class="promo">
+      <a class="promo__card promo__card--order" href="info/#order">
+        <h3>Как заказать</h3>
+        <span class="mini-list" aria-hidden="true"><b>Список запроса</b><em>3</em><span class="mini-list__row"><img src="assets/img/home/q1.webp" width="20" height="20" alt=""><i></i><i></i><img src="assets/icons/check-dark.svg" alt=""></span><span class="mini-list__row"><img src="assets/img/home/q2.webp" width="20" height="20" alt=""><i></i><i></i><img src="assets/icons/check-dark.svg" alt=""></span><span class="mini-list__row"><img src="assets/img/home/q3.webp" width="20" height="20" alt=""><i></i><i></i><img src="assets/icons/check-dark.svg" alt=""></span></span>
+        <span class="promo__go"><img src="assets/icons/chevron-white.svg" alt=""></span>
+      </a>
+      <a class="promo__card promo__card--partner" href="info/#partners">
+        <h3>Сотрудничество</h3>
+        <span class="book" aria-hidden="true"><b>МЫЙЗАМ</b><strong>Условия сотрудничества</strong><img src="assets/img/home/book.webp" alt=""></span>
+        <span class="promo__go"><img src="assets/icons/chevron-white.svg" alt=""></span>
+      </a>
+      <a class="promo__card promo__card--warranty" href="info/#warranty">
+        <h3>Гарантия</h3>
+        <img class="promo__faucet" src="assets/img/home/faucet.webp" alt="" loading="lazy">
+        <span class="promo__go"><img src="assets/icons/chevron-white.svg" alt=""></span>
+      </a>
+    </section>
+
+    <!-- 10b Оплата, о нас, вопросы -->
+    <section class="trio">
+      <a class="trio__col" href="info/#delivery"><img src="assets/icons/truck.svg" alt=""><span class="trio__label">Покупателям</span><strong>Оплата и доставка</strong><span class="btn btn--slate">Подробнее</span><span class="trio__cap">Как оплатить заказ и получить его<br>со склада в Бишкеке</span></a>
+      <a class="trio__col trio__col--photo" href="info/#about"><img class="trio__bg" src="assets/img/home/about.webp" alt="" loading="lazy"><img src="assets/icons/house.svg" alt=""><span class="trio__label">Компания</span><strong>О нас</strong><span class="btn btn--slate">Подробнее</span><span class="trio__cap">Более 20 лет поставляем сантехнику<br>магазинам Кыргызстана</span></a>
+      <a class="trio__col" href="info/#faq"><img src="assets/icons/chat.svg" alt=""><span class="trio__label">Помощь</span><strong>Ответы на вопросы</strong><span class="btn btn--slate">Подробнее</span><span class="trio__cap">Не нашли ответ? Напишите<br>менеджеру в WhatsApp</span></a>
+    </section>
+
+    <!-- 12 Поставщики -->
     <section class="brands-strip" aria-label="Наши поставщики">
       <div class="brands-strip__track">
         <ul class="brands-strip__list">
@@ -167,20 +274,24 @@
         </ul>
       </div>
     </section>
-
-    <!-- 03 Новинки -->
-    <section class="products" id="new">
-      <div class="products__head">
-        <h2 class="section-title">Новинки на складе</h2>
-        <a href="#" class="btn btn--outline">Все товары</a>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel__track" data-track></div>
-        <div class="carousel__dots" data-dots></div>
-      </div>
-    </section>
   </main>
 
-  <script src="assets/js/main.js?v=4"></script>
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="./" class="footer__logo" aria-label="Мыйзам — на главную">МЫЙЗАМ</a>
+        <p>ОсОО «Мыйзам Консалт»<br>Поставщик сантехники с 20-летним опытом<br>г. Бишкек, ул. Ибраимова, 253А</p>
+      </div>
+      <nav class="footer__col" aria-label="Каталог"><p>Каталог</p><a href="catalog/?c=vanny">Ванны</a><a href="catalog/?c=dushevye">Душевые</a><a href="catalog/?c=smesiteli">Смесители</a><a href="catalog/?c=sanfayans">Санфаянс</a><a href="catalog/?c=mebel-i-zerkala">Мебель для ванной</a><a href="catalog/?c=komplektuyuschie">Комплектующие</a></nav>
+      <nav class="footer__col" aria-label="Покупателям"><p>Покупателям</p><a href="info/#about">О нас</a><a href="info/#order">Как заказать</a><a href="info/#delivery">Оплата и доставка</a><a href="info/#warranty">Гарантия</a><a href="info/#faq">Ответы на вопросы</a><a href="request/">Список запроса</a></nav>
+      <div class="footer__col"><p>Контакты</p><a href="tel:+996557962295">+996 557 962 295</a><a href="https://wa.me/996557962295" target="_blank" rel="noopener">Написать в WhatsApp</a><a href="info/#contacts">Адрес</a><a href="info/#partners">Магазинам</a><a href="info/#club">Клуб Мыйзам</a></div>
+      <div class="footer__price"><p>Пришлём прайс<br>в WhatsApp</p><a href="https://wa.me/996557962295?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81." target="_blank" rel="noopener" class="btn btn--slate">Запросить прайс</a></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Мыйзам — все права защищены</span><span>Фото и характеристики товаров предоставлены заводами-поставщиками</span></div>
+  </footer>
+
+  <script src="assets/js/core.js?v=5"></script>
+  <script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
