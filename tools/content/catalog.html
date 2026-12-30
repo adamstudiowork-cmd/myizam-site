@@ -1,0 +1,24 @@
+
+    <nav class="crumbs" aria-label="Хлебные крошки" data-crumbs></nav>
+    <section class="cat-page" data-catalog>
+      <h1 class="page-title" data-title>Каталог сантехники</h1>
+      <p class="page-sub" data-sub></p>
+      <div class="cat-page__bar">
+        <span data-count>Загружаем каталог…</span>
+        <button class="filters-btn" type="button" data-filters-open>Фильтры</button>
+        <label class="sort"><span class="sr-only">Сортировка</span>
+          <select data-sort><option value="">По умолчанию</option><option value="name">По названию</option><option value="size-up">Размер: сначала меньше</option><option value="size-down">Размер: сначала больше</option></select>
+        </label>
+      </div>
+      <div class="cat-page__grid">
+        <aside class="cat-page__side">
+          <div class="filters" data-filters></div>
+          <div class="ask"><h2>Не нашли нужное?</h2><p>Напишите менеджеру, подберём товар или аналог под ваш проект.</p><a class="btn btn--white" href="{{wa}}" target="_blank" rel="noopener">Спросить</a></div>
+        </aside>
+        <div>
+          <div class="grid" data-grid></div>
+          <div class="more" data-more hidden><button class="btn btn--outline" type="button">Загрузить ещё</button><p></p></div>
+        </div>
+      </div>
+    </section>
+{{steps}}
